@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,276 · **Forks**: 220 · **Open issues**: 174 · **Contributors**: 55
+- **Stars**: 6,283 · **Forks**: 222 · **Open issues**: 174 · **Contributors**: 55
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 10 | 1 | 0 | 0 | 10 |
-| last60d | 2026-09-30 | 0 | 15 | 3 | 0 | 0 | 15 |
-| 90d | 2026-08-31 | 0 | 28 | 8 | 0 | 2 | 48 |
-| last180d | 2026-06-02 | 1 | 59 | 11 | 2 | 4 | 83 |
-| 360d | 2025-12-04 | 2 | 117 | 13 | 4 | 9 | 149 |
-| last720d | 2024-12-09 | 4 | 214 | 13 | 10 | 15 | 511 |
+| 30d | 2026-10-31 | 0 | 10 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 15 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 0 | 28 | 8 | 0 | 2 | 0 |
+| last180d | 2026-06-03 | 1 | 59 | 11 | 2 | 4 | 0 |
+| 360d | 2025-12-05 | 2 | 117 | 13 | 4 | 9 | 0 |
+| last720d | 2024-12-10 | 4 | 214 | 13 | 10 | 15 | 507 |
 
 ## Release assets
 
@@ -75,6 +75,23 @@ Lowest-scoring checks:
 | [procs-v0.14.12-x86_64-mac.zip](https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-x86_64-mac.zip) | 2.1 MiB | `other` |
 | [procs-v0.14.12-x86_64-windows.zip](https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-x86_64-windows.zip) | 1.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **138** distros on [repology.org](https://repology.org/project/procs). **34** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.14.11` | ⚠️ outdated |
+| Debian 14 | `0.14.11` | ⚠️ outdated |
+| Debian 13 | `0.14.10` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.14.10` | ⚠️ outdated |
+| Arch | `0.14.12` | ✅ latest |
+| Homebrew | `0.14.12` | ✅ latest |
+| Nix unstable | `0.14.12` | ✅ latest |
+| Void | `0.14.10` | ⚠️ outdated |
+| Alpine edge | `0.14.12` | ✅ latest |
+| openSUSE Tumbleweed | `0.14.12` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for procs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `procs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +101,4 @@ Install metadata for procs lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:14:43Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:17:32Z._
