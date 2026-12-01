@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.14.12` (2026-06-25)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-30
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 6,283 · **Forks**: 222 · **Open issues**: 174 · **Contributors**: 55
+- **Stars**: 6,295 · **Forks**: 224 · **Open issues**: 174 · **Contributors**: 55
 
 ## Totals (cumulative)
 
-- **Releases**: 111 · **Merged PRs**: 726 · **Open PRs**: 15 · **Closed issues**: 148 · **Open issues**: 26 · **Commits**: 2345
+- **Releases**: 111 · **Merged PRs**: 727 · **Open PRs**: 15 · **Closed issues**: 148 · **Open issues**: 26 · **Commits**: 2347
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 10 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 15 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 28 | 8 | 0 | 2 | 0 |
-| last180d | 2026-06-03 | 1 | 59 | 11 | 2 | 4 | 0 |
-| 360d | 2025-12-05 | 2 | 117 | 13 | 4 | 9 | 0 |
-| last720d | 2024-12-10 | 4 | 214 | 13 | 10 | 15 | 507 |
+| 30d | 2026-11-01 | 0 | 11 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-02 | 0 | 16 | 2 | 0 | 0 | 14 |
+| 90d | 2026-09-02 | 0 | 28 | 8 | 0 | 2 | 26 |
+| last180d | 2026-06-04 | 1 | 59 | 11 | 2 | 3 | 83 |
+| 360d | 2025-12-06 | 2 | 118 | 13 | 4 | 9 | 150 |
+| last720d | 2024-12-11 | 4 | 214 | 13 | 10 | 15 | 509 |
 
 ## Release assets
 
@@ -77,7 +77,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **138** distros on [repology.org](https://repology.org/project/procs). **34** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
+Reported by **132** distros on [repology.org](https://repology.org/project/procs). **34** are ✅ on the latest upstream release, **73** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -101,4 +101,4 @@ Install metadata for procs lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:17:32Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:56:02Z._
