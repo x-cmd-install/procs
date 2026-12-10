@@ -47,7 +47,7 @@ x install procs
 
 ## 流行度
 
-- **Star**: 6,372 · **Fork**: 243 · **开放 issue**: 174 · **贡献者**: 55
+- **Star**: 6,377 · **Fork**: 246 · **开放 issue**: 174 · **贡献者**: 55
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install procs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 7 | 14 | 0 | 0 | 8 |
-| last60d | 2026-10-10 | 0 | 14 | 15 | 0 | 0 | 14 |
-| 90d | 2026-09-10 | 0 | 21 | 19 | 0 | 1 | 21 |
-| last180d | 2026-06-12 | 1 | 56 | 25 | 2 | 3 | 81 |
-| 360d | 2025-12-14 | 2 | 118 | 27 | 4 | 9 | 147 |
-| last720d | 2024-12-19 | 4 | 211 | 27 | 10 | 15 | 505 |
+| 30d | 2026-11-10 | 0 | 7 | 14 | 0 | 0 | 8 |
+| last60d | 2026-10-11 | 0 | 14 | 15 | 0 | 0 | 14 |
+| 90d | 2026-09-11 | 0 | 21 | 19 | 0 | 1 | 21 |
+| last180d | 2026-06-13 | 1 | 56 | 25 | 2 | 3 | 81 |
+| 360d | 2025-12-15 | 2 | 118 | 27 | 4 | 9 | 147 |
+| last720d | 2024-12-20 | 4 | 211 | 27 | 10 | 15 | 501 |
 
 ## Release 资产
 
@@ -75,6 +75,23 @@ x install procs
 | [procs-v0.14.12-x86_64-mac.zip](https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-x86_64-mac.zip) | 2.1 MiB | `other` |
 | [procs-v0.14.12-x86_64-windows.zip](https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-x86_64-windows.zip) | 1.5 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/procs) 上共有 **137** 个发行版报告此项目。**39** 个 ✅ 已是最新上游版本，**73** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.14.11` | ⚠️ outdated |
+| Debian 14 | `0.14.11` | ⚠️ outdated |
+| Debian 13 | `0.14.10` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.14.10` | ⚠️ outdated |
+| Arch | `0.14.12` | ✅ latest |
+| Homebrew | `0.14.12` | ✅ latest |
+| Nix unstable | `0.14.12` | ✅ latest |
+| Void | `0.14.10` | ⚠️ outdated |
+| Alpine edge | `0.14.12` | ✅ latest |
+| openSUSE Tumbleweed | `0.14.12` | ✅ latest |
+
 ## 改进这些数据
 
 procs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `procs` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -84,4 +101,4 @@ procs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:07:24Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:20:24Z._
