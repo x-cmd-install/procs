@@ -1,554 +1,3 @@
-- repo: stalix
-  srcname: bin/procs
-  binname: bin/procs
-  visiblename: bin/procs
-  version: 0.14.12
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: stalix_dev
-  srcname: bin/procs
-  binname: bin/procs
-  visiblename: bin/procs
-  version: 0.14.12
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
-- repo: termux
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.12
-  origversion: null
-  status: newest
-  summary: A modern replacement for ps
-  maintainers:
-    - termux@github
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.12.1
-  origversion: 0.12.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.11.13
-  origversion: 0.11.13-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wikidata
-  srcname: Q105529760
-  visiblename: procs
-  version: 0.14.12
-  origversion: null
-  status: newest
-  summary: command-line task manager
-  licenses:
-    - MIT License
-- repo: alpine_3_18
-  subrepo: community
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: Bash completions for procs
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: Fish completions for procs
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.0
-  origversion: 0.14.0-r0
-  status: outdated
-  summary: Zsh completions for procs
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.3
-  origversion: 0.14.3-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust
-  maintainers:
-    - me@panekj.dev
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.3
-  origversion: 0.14.3-r0
-  status: outdated
-  summary: Bash completions for procs
-  maintainers:
-    - me@panekj.dev
-  licenses:
-    - MIT
-- repo: chocolatey
-  binname: procs
-  visiblename: procs
-  version: 0.14.12
-  origversion: null
-  status: newest
-  summary: A modern replacement for ps
-- repo: alpine_3_19
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.3
-  origversion: 0.14.3-r0
-  status: outdated
-  summary: Fish completions for procs
-  maintainers:
-    - me@panekj.dev
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.3
-  origversion: 0.14.3-r0
-  status: outdated
-  summary: Zsh completions for procs
-  maintainers:
-    - me@panekj.dev
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.5
-  origversion: 0.14.5-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.5
-  origversion: 0.14.5-r0
-  status: outdated
-  summary: Bash completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: procs
-  binname: procs-doc
-  visiblename: procs-doc
-  version: 0.14.5
-  origversion: 0.14.5-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.5
-  origversion: 0.14.5-r0
-  status: outdated
-  summary: Fish completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.5
-  origversion: 0.14.5-r0
-  status: outdated
-  summary: Zsh completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.8
-  origversion: 0.14.8-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.8
-  origversion: 0.14.8-r0
-  status: outdated
-  summary: Bash completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: procs
-  binname: procs-doc
-  visiblename: procs-doc
-  version: 0.14.8
-  origversion: 0.14.8-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: crates_io
-  srcname: procs
-  visiblename: procs
-  version: 0.14.12
-  origversion: null
-  status: newest
-  summary: A modern replacement for ps
-- repo: alpine_3_21
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.8
-  origversion: 0.14.8-r0
-  status: outdated
-  summary: Fish completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.8
-  origversion: 0.14.8-r0
-  status: outdated
-  summary: Zsh completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Bash completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: procs
-  binname: procs-doc
-  visiblename: procs-doc
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Fish completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Zsh completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Bash completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: procs
-  binname: procs-doc
-  visiblename: procs-doc
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: crux_37
-  subrepo: contrib
-  srcname: procs
-  visiblename: procs
-  version: 0.14.10
-  origversion: null
-  status: outdated
-  summary: ps written in rust
-  maintainers:
-    - tbier@posteo.de
-- repo: alpine_3_23
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Fish completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.10
-  origversion: 0.14.10-r0
-  status: outdated
-  summary: Zsh completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.11
-  origversion: 0.14.11-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.11
-  origversion: 0.14.11-r0
-  status: outdated
-  summary: Bash completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: procs
-  binname: procs-doc
-  visiblename: procs-doc
-  version: 0.14.11
-  origversion: 0.14.11-r0
-  status: outdated
-  summary: Modern replacement for ps written in Rust (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.11
-  origversion: 0.14.11-r0
-  status: outdated
-  summary: Fish completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.11
-  origversion: 0.14.11-r0
-  status: outdated
-  summary: Zsh completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Modern replacement for ps written in Rust
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Bash completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: procs
-  binname: procs-doc
-  visiblename: procs-doc
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Modern replacement for ps written in Rust (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
 - repo: crux_38
   subrepo: contrib
   srcname: procs
@@ -559,95 +8,175 @@
   summary: ps written in rust
   maintainers:
     - tbier@posteo.de
-- repo: alpine_3_25
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Fish completions for procs
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.14.11
+  origversion: 0.14.11-1~ops2deb
+  status: legacy
   maintainers:
-    - omni+alpine@hack.org
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.14.10
+  origversion: 0.14.10-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.14.9
+  origversion: 0.14.9-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.14.8
+  origversion: 0.14.8-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.14.7
+  origversion: 0.14.7-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.14.6
+  origversion: 0.14.6-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.14.5
+  origversion: 0.14.5-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.14.4
+  origversion: 0.14.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: liguros_stable
+  srcname: sys-process/procs
+  visiblename: sys-process/procs
+  version: 0.14.6
+  origversion: 0.14.6-r1
+  status: outdated
+  summary: Modern replacement for ps
+  maintainers:
+    - sam@gentoo.org
   licenses:
     - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Zsh completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
+    - Apache-2.0
+    - BSD
+    - ISC
+    - MPL-2.0
+    - Unicode-DFS-2016
+  categories:
+    - sys-process
+- repo: baulk
   srcname: procs
   binname: procs
   visiblename: procs
   version: 0.14.12
-  origversion: 0.14.12-r1
+  origversion: null
   status: newest
+  summary: A modern replacement for ps written in Rust
+- repo: chocolatey
+  binname: procs
+  visiblename: procs
+  version: 0.14.12
+  origversion: null
+  status: newest
+  summary: A modern replacement for ps
+- repo: liguros_develop
+  srcname: sys-process/procs
+  visiblename: sys-process/procs
+  version: 0.14.6
+  origversion: 0.14.6-r1
+  status: legacy
+  summary: Modern replacement for ps
+  maintainers:
+    - sam@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD
+    - ISC
+    - MPL-2.0
+    - Unicode-DFS-2016
+  categories:
+    - sys-process
+- repo: crates_io
+  srcname: procs
+  visiblename: procs
+  version: 0.14.12
+  origversion: null
+  status: newest
+  summary: A modern replacement for ps
+- repo: crux_37
+  subrepo: contrib
+  srcname: procs
+  visiblename: procs
+  version: 0.14.10
+  origversion: null
+  status: outdated
+  summary: ps written in rust
+  maintainers:
+    - tbier@posteo.de
+- repo: liguros_develop
+  srcname: sys-process/procs
+  visiblename: sys-process/procs
+  version: 0.14.9
+  origversion: null
+  status: outdated
+  summary: Modern replacement for ps
+  maintainers:
+    - sam@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - BSD
+    - ISC
+    - MPL-2.0
+    - Unicode-3.0
+  categories:
+    - sys-process
+- repo: alpine_3_18
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
   summary: Modern replacement for ps written in Rust
   maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: procs
-  binname: procs-bash-completion
-  visiblename: procs-bash-completion
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Bash completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: procs
-  binname: procs-doc
-  visiblename: procs-doc
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Modern replacement for ps written in Rust (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: procs
-  binname: procs-fish-completion
-  visiblename: procs-fish-completion
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Fish completions for procs
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: procs
-  binname: procs-zsh-completion
-  visiblename: procs-zsh-completion
-  version: 0.14.12
-  origversion: 0.14.12-r1
-  status: newest
-  summary: Zsh completions for procs
-  maintainers:
-    - omni+alpine@hack.org
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alt_p11
@@ -666,6 +195,573 @@
     - MIT
   categories:
     - Monitoring
+- repo: alpine_3_18
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: Bash completions for procs
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: Fish completions for procs
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.0
+  origversion: 0.14.0-r0
+  status: outdated
+  summary: Zsh completions for procs
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.3
+  origversion: 0.14.3-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust
+  maintainers:
+    - me@panekj.dev
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.3
+  origversion: 0.14.3-r0
+  status: outdated
+  summary: Bash completions for procs
+  maintainers:
+    - me@panekj.dev
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.3
+  origversion: 0.14.3-r0
+  status: outdated
+  summary: Fish completions for procs
+  maintainers:
+    - me@panekj.dev
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.3
+  origversion: 0.14.3-r0
+  status: outdated
+  summary: Zsh completions for procs
+  maintainers:
+    - me@panekj.dev
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.5
+  origversion: 0.14.5-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.5
+  origversion: 0.14.5-r0
+  status: outdated
+  summary: Bash completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: procs
+  binname: procs-doc
+  visiblename: procs-doc
+  version: 0.14.5
+  origversion: 0.14.5-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.5
+  origversion: 0.14.5-r0
+  status: outdated
+  summary: Fish completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.5
+  origversion: 0.14.5-r0
+  status: outdated
+  summary: Zsh completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.8
+  origversion: 0.14.8-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.8
+  origversion: 0.14.8-r0
+  status: outdated
+  summary: Bash completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: procs
+  binname: procs-doc
+  visiblename: procs-doc
+  version: 0.14.8
+  origversion: 0.14.8-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.8
+  origversion: 0.14.8-r0
+  status: outdated
+  summary: Fish completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.8
+  origversion: 0.14.8-r0
+  status: outdated
+  summary: Zsh completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Bash completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: procs
+  binname: procs-doc
+  visiblename: procs-doc
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Fish completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: homebrew
+  srcname: procs
+  visiblename: procs
+  version: 0.14.12
+  origversion: null
+  status: newest
+  summary: Modern replacement for ps written in Rust
+- repo: alpine_3_22
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Zsh completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Bash completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: procs
+  binname: procs-doc
+  visiblename: procs-doc
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Fish completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.10
+  origversion: 0.14.10-r0
+  status: outdated
+  summary: Zsh completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.11
+  origversion: 0.14.11-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.11
+  origversion: 0.14.11-r0
+  status: outdated
+  summary: Bash completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: procs
+  binname: procs-doc
+  visiblename: procs-doc
+  version: 0.14.11
+  origversion: 0.14.11-r0
+  status: outdated
+  summary: Modern replacement for ps written in Rust (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.11
+  origversion: 0.14.11-r0
+  status: outdated
+  summary: Fish completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: kali_rolling
+  subrepo: main
+  srcname: rust-procs
+  binnames:
+    - procs
+  visiblename: rust-procs
+  version: 0.14.11
+  origversion: 0.14.11-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - noisycoil@debian.org
+  categories:
+    - misc
+- repo: alpine_3_24
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.11
+  origversion: 0.14.11-r0
+  status: outdated
+  summary: Zsh completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Modern replacement for ps written in Rust
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Bash completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: procs
+  binname: procs-doc
+  visiblename: procs-doc
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Modern replacement for ps written in Rust (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Fish completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Zsh completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Modern replacement for ps written in Rust
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: procs
+  binname: procs-bash-completion
+  visiblename: procs-bash-completion
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Bash completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: procs
+  binname: procs-doc
+  visiblename: procs-doc
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Modern replacement for ps written in Rust (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: procs
+  binname: procs-fish-completion
+  visiblename: procs-fish-completion
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Fish completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: procs
+  binname: procs-zsh-completion
+  visiblename: procs-zsh-completion
+  version: 0.14.12
+  origversion: 0.14.12-r1
+  status: newest
+  summary: Zsh completions for procs
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: procs
   binnames:
@@ -705,14 +801,6 @@
     - wcasanova@aur
   licenses:
     - MIT
-- repo: baulk
-  srcname: procs
-  binname: procs
-  visiblename: procs
-  version: 0.14.12
-  origversion: null
-  status: newest
-  summary: A modern replacement for ps written in Rust
 - repo: debian_13
   subrepo: trixie/main
   srcname: rust-procs
@@ -1007,81 +1095,6 @@
   origversion: null
   status: newest
   summary: Modern replacement for @command{ps}
-- repo: homebrew
-  srcname: procs
-  visiblename: procs
-  version: 0.14.12
-  origversion: null
-  status: newest
-  summary: Modern replacement for ps written in Rust
-- repo: kali_rolling
-  subrepo: main
-  srcname: rust-procs
-  binnames:
-    - procs
-  visiblename: rust-procs
-  version: 0.14.11
-  origversion: 0.14.11-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - noisycoil@debian.org
-  categories:
-    - misc
-- repo: liguros_stable
-  srcname: sys-process/procs
-  visiblename: sys-process/procs
-  version: 0.14.6
-  origversion: 0.14.6-r1
-  status: outdated
-  summary: Modern replacement for ps
-  maintainers:
-    - sam@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - ISC
-    - MPL-2.0
-    - Unicode-DFS-2016
-  categories:
-    - sys-process
-- repo: liguros_develop
-  srcname: sys-process/procs
-  visiblename: sys-process/procs
-  version: 0.14.6
-  origversion: 0.14.6-r1
-  status: legacy
-  summary: Modern replacement for ps
-  maintainers:
-    - sam@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - ISC
-    - MPL-2.0
-    - Unicode-DFS-2016
-  categories:
-    - sys-process
-- repo: liguros_develop
-  srcname: sys-process/procs
-  visiblename: sys-process/procs
-  version: 0.14.9
-  origversion: null
-  status: outdated
-  summary: Modern replacement for ps
-  maintainers:
-    - sam@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - BSD
-    - ISC
-    - MPL-2.0
-    - Unicode-3.0
-  categories:
-    - sys-process
 - repo: macports
   srcname: sysutils/procs
   binname: procs
@@ -1273,7 +1286,7 @@
     - procs-debugsource
   visiblename: procs
   version: 0.14.12
-  origversion: 0.14.12-1.4
+  origversion: 0.14.12-1.5
   status: newest
   summary: A modern replacement for ps written in Rust
   licenses:
@@ -1425,6 +1438,38 @@
     - MIT
   categories:
     - debug
+- repo: stalix
+  srcname: bin/procs
+  binname: bin/procs
+  visiblename: bin/procs
+  version: 0.14.12
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: stalix_dev
+  srcname: bin/procs
+  binname: bin/procs
+  visiblename: bin/procs
+  version: 0.14.12
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: termux
+  srcname: procs
+  binname: procs
+  visiblename: procs
+  version: 0.14.12
+  origversion: null
+  status: newest
+  summary: A modern replacement for ps
+  maintainers:
+    - termux@github
 - repo: ubuntu_25_04
   subrepo: plucky/universe
   srcname: rust-procs
@@ -1468,20 +1513,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: rust-procs
-  binnames:
-    - procs
-  visiblename: rust-procs
-  version: 0.14.10
-  origversion: 0.14.10-5
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - noisycoil@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
   subrepo: resolute-updates/universe
   srcname: rust-procs
   binnames:
@@ -1489,6 +1520,20 @@
   visiblename: rust-procs
   version: 0.14.10
   origversion: 0.14.10-5build1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - noisycoil@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: rust-procs
+  binnames:
+    - procs
+  visiblename: rust-procs
+  version: 0.14.10
+  origversion: 0.14.10-5
   status: outdated
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -1543,78 +1588,6 @@
   version: 0.14.12
   origversion: 0.14.12-1~ops2deb
   status: newest
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.14.11
-  origversion: 0.14.11-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.14.10
-  origversion: 0.14.10-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.14.9
-  origversion: 0.14.9-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.14.8
-  origversion: 0.14.8-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.14.7
-  origversion: 0.14.7-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.14.6
-  origversion: 0.14.6-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.14.5
-  origversion: 0.14.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: procs
-  visiblename: procs
-  version: 0.14.4
-  origversion: 0.14.4-1~ops2deb
-  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -1698,3 +1671,30 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.12.1
+  origversion: 0.12.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: procs
+  visiblename: procs
+  version: 0.11.13
+  origversion: 0.11.13-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wikidata
+  srcname: Q105529760
+  visiblename: procs
+  version: 0.14.12
+  origversion: null
+  status: newest
+  summary: command-line task manager
+  licenses:
+    - MIT License
