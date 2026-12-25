@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,334 · **Forks**: 251 · **Open issues**: 174 · **Contributors**: 55
+- **Stars**: 6,336 · **Forks**: 252 · **Open issues**: 174 · **Contributors**: 55
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 2 | 19 | 0 | 0 | 1 |
-| last60d | 2026-10-25 | 0 | 12 | 20 | 0 | 0 | 11 |
-| 90d | 2026-09-25 | 0 | 16 | 23 | 0 | 1 | 16 |
-| last180d | 2026-06-27 | 0 | 53 | 31 | 1 | 3 | 71 |
-| 360d | 2025-12-29 | 2 | 114 | 33 | 3 | 9 | 146 |
-| last720d | 2025-01-03 | 4 | 209 | 33 | 10 | 15 | 497 |
+| 30d | 2026-11-25 | 0 | 2 | 19 | 0 | 0 | 1 |
+| last60d | 2026-10-26 | 0 | 11 | 20 | 0 | 0 | 11 |
+| 90d | 2026-09-26 | 0 | 16 | 23 | 0 | 1 | 16 |
+| last180d | 2026-06-28 | 0 | 53 | 31 | 1 | 3 | 71 |
+| 360d | 2025-12-30 | 2 | 114 | 33 | 3 | 9 | 146 |
+| last720d | 2025-01-04 | 4 | 208 | 33 | 10 | 15 | 497 |
 
 ## Release assets
 
@@ -77,7 +77,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **137** distros on [repology.org](https://repology.org/project/procs). **38** are ✅ on the latest upstream release, **73** are ⚠️ on an older version.
+Reported by **139** distros on [repology.org](https://repology.org/project/procs). **38** are ✅ on the latest upstream release, **75** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -101,4 +101,4 @@ Install metadata for procs lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:58:17Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:47:22Z._
