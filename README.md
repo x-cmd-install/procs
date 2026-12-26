@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 2 | 19 | 0 | 0 | 1 |
-| last60d | 2026-10-26 | 0 | 11 | 20 | 0 | 0 | 11 |
-| 90d | 2026-09-26 | 0 | 16 | 23 | 0 | 1 | 16 |
-| last180d | 2026-06-28 | 0 | 53 | 31 | 1 | 3 | 71 |
-| 360d | 2025-12-30 | 2 | 114 | 33 | 3 | 9 | 146 |
-| last720d | 2025-01-04 | 4 | 208 | 33 | 10 | 15 | 497 |
+| 30d | 2026-11-26 | 0 | 1 | 19 | 0 | 0 | 1 |
+| last60d | 2026-10-27 | 0 | 11 | 20 | 0 | 0 | 11 |
+| 90d | 2026-09-27 | 0 | 16 | 23 | 0 | 1 | 16 |
+| last180d | 2026-06-29 | 0 | 52 | 31 | 1 | 3 | 71 |
+| 360d | 2025-12-31 | 2 | 114 | 33 | 3 | 9 | 146 |
+| last720d | 2025-01-05 | 4 | 208 | 33 | 10 | 15 | 496 |
 
 ## Release assets
 
@@ -75,23 +75,6 @@ Lowest-scoring checks:
 | [procs-v0.14.12-x86_64-mac.zip](https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-x86_64-mac.zip) | 2.1 MiB | `other` |
 | [procs-v0.14.12-x86_64-windows.zip](https://github.com/dalance/procs/releases/download/v0.14.12/procs-v0.14.12-x86_64-windows.zip) | 1.5 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **139** distros on [repology.org](https://repology.org/project/procs). **38** are ✅ on the latest upstream release, **75** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.14.11` | ⚠️ outdated |
-| Debian 14 | `0.14.11` | ⚠️ outdated |
-| Debian 13 | `0.14.10` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.14.10` | ⚠️ outdated |
-| Arch | `0.14.12` | ✅ latest |
-| Homebrew | `0.14.12` | ✅ latest |
-| Nix unstable | `0.14.12` | ✅ latest |
-| Void | `0.14.10` | ⚠️ outdated |
-| Alpine edge | `0.14.12` | ✅ latest |
-| openSUSE Tumbleweed | `0.14.12` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for procs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `procs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +84,4 @@ Install metadata for procs lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:47:22Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:42:03Z._
